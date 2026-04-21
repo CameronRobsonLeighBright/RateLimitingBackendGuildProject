@@ -23,6 +23,7 @@ public class ApiKeyMiddleware(RequestDelegate next)
         }
 
         context.Items["ClientId"] = client!.ClientId;
+        context.Items["ClientConfig"] = client;
         await next(context);
     }
 }

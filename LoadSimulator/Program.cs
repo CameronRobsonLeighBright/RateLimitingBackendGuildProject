@@ -11,7 +11,7 @@ var clients = new[]
 {
     ("client-a", "key-client-a"),
     ("client-b", "key-client-b"),
-    ("client-c", "key-client-c"),
+    ("client-c", "key-client-c")
 };
 
 var cts = new CancellationTokenSource();
